@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a visual glitch, audio issue, warning, or version compatibility problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: pack-version
+    attributes:
+      label: Pack Version
+      placeholder: "e.g., 1.3"
+    validations:
+      required: true
+  - type: input
+    id: mc-version
+    attributes:
+      label: Minecraft Java Edition Version
+      placeholder: "e.g., 26.4.1, 26.3, 1.21.11"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Mods, Shaders, or Other Packs
+      placeholder: "e.g., Vanilla, or Fabric + Iris + BSL Shaders"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (missing texture, flickering, wrong size/angle, missing sound/subtitle, Shelf alignment, or red version warning).
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Game Log Excerpt (Optional)
+      description: Paste any relevant ERROR or WARN lines if available.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots (Optional)
+      description: Drag and drop screenshots or clips showing the issue.
+    validations:
+      required: false

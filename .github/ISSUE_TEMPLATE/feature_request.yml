@@ -1,0 +1,19 @@
+name: Feature or Compatibility Request
+description: Suggest an improvement or request support for a new Minecraft version.
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: mc-version
+    attributes:
+      label: Target Minecraft Version (if applicable)
+      placeholder: "e.g., 26.5"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Suggestion Details
+      description: Describe what you would like added, improved, or supported.
+    validations:
+      required: true
